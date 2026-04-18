@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AYAN Trading & Investment</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(rgba(10,61,98,0.9),rgba(10,61,98,0.9)),
+    url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab');
+    background-size: cover;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+header img {
+    width: 130px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+nav {
+    background: #0a3d62;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lang-switch {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+}
+
+.lang-switch button {
+    padding: 6px 12px;
+    margin: 2px;
+    border: none;
+    cursor: pointer;
+    background: #d4af37;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    color: #0a3d62;
+    text-align: center;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+    text-align: center;
+}
+
+footer {
+    background: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- زر تغيير اللغة -->
+<div class="lang-switch">
+    <button onclick="setLang('ar')">AR</button>
+    <button onclick="setLang('en')">EN</button>
+</div>
+
+<header>
+    <img src="logo.jpg">
+    <h1 id="title">شركة أيان للتجارة والاستثمار المحدودة</h1>
+    <p id="subtitle">نقود الاستثمار ونبني المستقبل بثقة واحترافية</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2 id="about-title">من نحن</h2>
+    <p id="about-text" style="text-align:center; line-height:1.8;">
+        شركة أيان للتجارة والاستثمار المحدودة هي شركة متخصصة في تنفيذ وإدارة المشاريع 
+        في مجالات متعددة تشمل الزراعة، الإنشاءات، التكنولوجيا، النقل، والخدمات الميكانيكية.
+        نسعى لتقديم حلول استثمارية متكاملة وبناء شراكات قوية لتحقيق النجاح المستدام.
+    </p>
+</section>
+
+<section id="services">
+    <h2 id="services-title">خدماتنا</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef">
+            <div class="card-content">المشاريع الزراعية</div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+            <div class="card-content">المشاريع الإنشائية</div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+            <div class="card-content">المشاريع التكنولوجية</div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def">
+            <div class="card-content">البنية التحتية والنقل</div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1515923162033-01b95a4a9a9d">
+            <div class="card-content">خدمات السيارات والميكانيكا</div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 id="contact-title">تواصل معنا</h2>
+
+    <p style="text-align:center;">
+        📞 +249123122888 <br>
+        📧 ayantradingait@gmail.com <br>
+        📍 السودان <br><br>
+
+        <a href="https://x.com/ayaninvestment?s=21&t=RL_b7LtN7nTAXU5AHKkvDw" target="_blank">X</a> |
+        <a href="https://www.facebook.com/share/1B2TgAaiJo/?mibextid=wwXIfr" target="_blank">Facebook</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 AYAN Trading & Investment</p>
+</footer>
+
+<!-- زر واتساب -->
+<a href="https://wa.me/249123122888" target="_blank" style="
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+font-size:20px;">
+💬
+</a>
+
+<script>
+function setLang(lang){
+    if(lang==='en'){
+        document.documentElement.dir='ltr';
+        document.getElementById('title').innerText='AYAN Trading & Investment Co. Ltd';
+        document.getElementById('subtitle').innerText='We lead investment and build the future with professionalism';
+        document.getElementById('about-title').innerText='About Us';
+        document.getElementById('about-text').innerText='AYAN is a multi-sector investment and project management company delivering sustainable solutions across agriculture, construction, technology, logistics, and automotive services.';
+        document.getElementById('services-title').innerText='Services';
+        document.getElementById('contact-title').innerText='Contact';
+    } else {
+        document.documentElement.dir='rtl';
+        document.getElementById('title').innerText='شركة أيان للتجارة والاستثمار المحدودة';
+        document.getElementById('subtitle').innerText='نقود الاستثمار ونبني المستقبل بثقة واحترافية';
+        document.getElementById('about-title').innerText='من نحن';
+        document.getElementById('about-text').innerText='شركة أيان للتجارة والاستثمار المحدودة هي شركة متخصصة في تنفيذ وإدارة المشاريع في مجالات متعددة تشمل الزراعة، الإنشاءات، التكنولوجيا، النقل، والخدمات الميكانيكية.';
+        document.getElementById('services-title').innerText='خدماتنا';
+        document.getElementById('contact-title').innerText='تواصل معنا';
+    }
+}
+</script>
+
+</body>
+</html>
